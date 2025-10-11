@@ -1,388 +1,468 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name=" Haz crecer tu negocio a tu manera con ProdArt" content= "Sombreros,Mochilas,Hamacas,Bolsos." >
-    <title>ProdArt</title>
-    <!-- iconos-->
-    <link rel="apple-touch-icon" href="assets/img/">
-    <!-- css-->
-     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-     <link rel="stylesheet" href="assets/css/templatemo.css">
-     <link rel="stylesheet" href="assets/css/custom.css">
-     <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Upcus — Tu arte, tu negocio, tu crecimiento. Plataforma de e-commerce para artesanos colombianos. Sombreros, hamacas, mochilas y accesorios hechos a mano." />
+  <meta name="keywords" content="Upcus, artesanías, sombreros, mochilas, hamacas, bolsos, comercio justo, productos colombianos" />
+  <meta name="author" content="Upcus Team" />
+
+  <title>Upcus | Tu arte, tu negocio, tu crecimiento</title>
+
+  <link rel="icon" type="image/png" href="assets/img/logo.png" />
+  <link rel="apple-touch-icon" href="assets/img/logo.png" />
+
+  
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/css/templatemo.css" />
+  <link rel="stylesheet" href="assets/css/custom.css" />
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css" />
+
+  <meta property="og:title" content="Upcus | Artesanías Colombianas" />
+  <meta property="og:description" content="Upcus - Conecta artesanos con compradores. Productos auténticos, sostenibles y con historia." />
+  <meta property="og:image" content="assets/img/feature_prod_01.jpg" />
+  <meta property="og:type" content="website" />
+
+
 </head>
 <body>
-    <!-- inicio encabezado-->
-    <nav class="navbar navbar-expand-lg bg-dark navbar-light" id="templatemo_nav_top">
-        <div class="container text-light">
-            <div class="w-100 d-flex justify-content-between">
-                <div>
-                    <i class="fa fa-envelope mx-2"></i>
-                    <a class="navbar-sm-brand text-light text-decoration-none" href="mailto:info@prodart.com">info@prodart.com</a>
-                    <i class="fa fa-phone mx-2"></i>
-                    <a class="navbar-sm-brand text-light text-decoration-none" href="tel: 057-320-202-02-02">057-320-202-02-02</a>
-                </div>
-                <div>
-                    <a class="text-light" href="https://fb.com/templatemo" target="_blank" rel="sponsored"><i class="fab fa-facebook-f fa-sm fa-fw me-2"></i></a>
-                    <a class="text-light" href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram fa-sm fa-fw me-2"></i></a>
-                    <a class="text-light" href="https://twitter.com/" target="_blank"><i class="fab fa-twitter fa-sm fa-fw me-2"></i></a>
-                </div>
-            </div>
-
+  <!-- ======================================================== -->
+  <!-- BARRA SUPERIOR (Contacto rápido y redes)                 -->
+  <!-- ======================================================== -->
+  <nav class="navbar navbar-expand-lg bg-dark navbar-light" id="upcus_nav_top">
+    <div class="container text-light">
+      <div class="w-100 d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center">
+          <i class="fa fa-envelope mx-2"></i>
+          <a class="navbar-sm-brand text-light text-decoration-none" href="mailto:info@upcus.com">info@upcus.com</a>
+          <i class="fa fa-phone mx-2 ms-3"></i>
+          <a class="navbar-sm-brand text-light text-decoration-none" href="tel:+573205555555">+57 320 555 55 55</a>
         </div>
-    </nav>
-    <!-- fin encabezado-->
-    <!-- inicio menu-->
-         <!-- Header -->
-    <nav class="navbar navbar-expand-lg navbar-light shadow">
-        <div class="container d-flex justify-content-between align-items-center">
 
-            <a class="navbar-brand text-success logo h1 align-self-center" href="index.html">
-                ProdArt
-            </a>
-            <!-- fecha -->
-            <script>
-                var f = new Date();
-                document.write(f.getDate() + "/" + (f.getMonth() +1) + "/" + f.getFullYear());
-                </script>
-            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#templatemo_main_nav" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="align-self-center collapse navbar-collapse flex-fill  d-lg-flex justify-content-lg-between" id="templatemo_main_nav">
-                <div class="flex-fill">
-                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="index.html">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="acercade.html">A cerca de</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="compras.html">Compras</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="productos.html">Productos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="contacto.html">Contacto</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="navbar align-self-center d-flex">
-                    <div class="d-lg-none flex-sm-fill mt-3 mb-4 col-7 col-sm-auto pr-3">
-                        <div class="input-group">
-                            <input type="text" class="form-control" id="inputMobileSearch" placeholder="Buscar ...">
-                            <div class="input-group-text">
-                                <i class="fa fa-fw fa-search"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <a class="nav-icon d-none d-lg-inline" href="#" data-bs-toggle="modal" data-bs-target="#templatemo_search">
-                        <i class="fa fa-fw fa-search text-dark mr-2"></i>
-                    </a>
-                    <a class="nav-icon position-relative text-decoration-none" href="compras.html">
-                        <i class="fa fa-fw fa-cart-arrow-down text-dark mr-1"></i>
-                        <span id="carrito-value" class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark"></span>
-                    </a>
-                    <a class="nav-icon position-relative text-decoration-none" href="#">
-                        <i class="fa fa-fw fa-user text-dark mr-3"></i>
-                        <span id="contador" class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark"></span>
-                    </a>
-                </div>
-            </div>
-
+        <div class="d-flex align-items-center">
+          <a class="text-light me-2" href="https://facebook.com/" target="_blank" rel="noopener"><i class="fab fa-facebook-f fa-sm"></i></a>
+          <a class="text-light me-2" href="https://instagram.com/" target="_blank" rel="noopener"><i class="fab fa-instagram fa-sm"></i></a>
+          <a class="text-light" href="https://twitter.com/" target="_blank" rel="noopener"><i class="fab fa-twitter fa-sm"></i></a>
         </div>
-    </nav>
-<!-- fin menu-->
- <!-- Modal -->
- <div class="modal fade bg-white" id="templatemo_search" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-lg" role="document">
-        <div class="w-100 pt-1 mb-5 text-right">
-            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-        <form action="" method="get" class="modal-content modal-body border-0 p-0">
-            <div class="input-group mb-2">
-                <input type="text" class="form-control" id="inputModalSearch" name="q" placeholder="Buscar ...">
-                <button type="submit" class="input-group-text bg-success text-light">
-                    <i class="fa fa-fw fa-search text-white"></i>
-                </button>
-                
-            </div>
-            <p><br>Escriba el producto a Buscar ...</p>
-        </form>
+      </div>
     </div>
-</div>
+  </nav>
 
+  <!-- ======================================================== -->
+  <!-- MENÚ PRINCIPAL                                           -->
+  <!-- ======================================================== -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow-sm py-3">
+    <div class="container d-flex justify-content-between align-items-center">
 
-    <!-- inicio secciones-->
-<!-- carrusel -->
-<div id="template-mo-zay-hero-carousel" class="carousel slide" data-bs-ride="carousel">
-    <ol class="carousel-indicators">
-        <li data-bs-target="#template-mo-zay-hero-carousel" data-bs-slide-to="0" class="active"></li>
-        <li data-bs-target="#template-mo-zay-hero-carousel" data-bs-slide-to="1"></li>
-        <li data-bs-target="#template-mo-zay-hero-carousel" data-bs-slide-to="2"></li>
-    </ol>
+      <!-- Logo / Marca -->
+      <a class="navbar-brand text-dark logo h1 m-0" href="index.html">
+        <img src="assets/img/logo.png" alt="Upcus logo" style="height:38px; vertical-align:middle; margin-right:8px;">
+        <span class="fw-bold">Upcus</span>
+      </a>
+
+      <!-- Fecha (solo visual) -->
+      <span class="text-muted small d-none d-lg-inline-block me-3">
+        <script>
+          const fechaNow = new Date();
+          document.write(fechaNow.getDate() + "/" + (fechaNow.getMonth() + 1) + "/" + fechaNow.getFullYear());
+        </script>
+      </span>
+
+      <!-- Botón responsive -->
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#upcus_main_nav" aria-controls="upcus_main_nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Links -->
+      <div class="collapse navbar-collapse" id="upcus_main_nav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="acercade.html">Acerca de</a></li>
+          <li class="nav-item"><a class="nav-link" href="compras.html">Compras</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+
+        <!-- Iconos derecha: búsqueda, carrito y usuario/contador -->
+        <div class="d-flex align-items-center">
+          <a class="nav-link text-dark me-3" href="#" data-bs-toggle="modal" data-bs-target="#upcus_search_modal" title="Buscar">
+            <i class="fa fa-search"></i>
+          </a>
+
+          <a class="nav-link position-relative text-dark me-3" href="compras.html" title="Ver carrito">
+            <i class="fa fa-shopping-cart"></i>
+            <span id="carrito-value" class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle">0</span>
+          </a>
+
+          <a class="nav-link position-relative text-dark" href="#" title="Visitas">
+            <i class="fa fa-user"></i>
+            <span id="contador" class="badge bg-info rounded-pill position-absolute top-0 start-100 translate-middle">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======================================================== -->
+  <!-- MODAL BUSCADOR                                           -->
+  <!-- ======================================================== -->
+  <div class="modal fade" id="upcus_search_modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content border-0">
+        <div class="modal-header">
+          <h5 class="modal-title">Buscar en Upcus</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <form id="form-busqueda" action="productos.html" method="get" onsubmit="return false;">
+            <div class="input-group">
+              <input id="input-search" type="text" class="form-control" placeholder="Escribe el producto que buscas..." aria-label="Buscar producto">
+              <button id="btn-search" class="btn btn-primary" type="submit">Buscar</button>
+            </div>
+            <small class="text-muted d-block mt-2">Ejemplo: "Sombrero", "Mochila Wayuu", "Hamaca".</small>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- HERO / CARRUSEL PRINCIPAL                                -->
+  <!-- ======================================================== -->
+  <div id="upcus-hero-carousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#upcus-hero-carousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#upcus-hero-carousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#upcus-hero-carousel" data-bs-slide-to="2"></button>
+    </div>
+
     <div class="carousel-inner">
-        <div class="carousel-item active">
-            <div class="container">
-                <div class="row p-5">
-                    <div class="mx-auto col-md-8 col-lg-6 order-lg-last">
-                        <img class="img-fluid" src="assets/img/category_img_01.jpg" alt="">
-                    </div>
-                    <div class="col-lg-6 mb-0 d-flex align-items-center">
-                        <div class="text-align-left align-self-center">
-                            <h1 class="h1 text-success"><b>ProdArt</b> eCommerce</h1>
-                            <h3 class="h2">La tienda de Productos Artesanales...</h3>
-                            <p>
-                                En ProdArt, somos un equipo apasionado por la artesanía y la cultura local.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="carousel-item">
-            <div class="container">
-                <div class="row p-5">
-                    <div class="mx-auto col-md-8 col-lg-6 order-lg-last">
-                        <img class="img-fluid" src="assets/img/category_img_03.jpg" alt="">
-                    </div>
-                    <div class="col-lg-6 mb-0 d-flex align-items-center">
-                        <div class="text-align-left">
-                            <h1 class="h1">Accesorios</h1>
-                            <h3 class="h2">Línea de accesorios de la tienda.</h3>
-                            <p>
-                                
-                                 <strong></strong> 
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="carousel-item">
-            <div class="container">
-                <div class="row p-5">
-                    <div class="mx-auto col-md-8 col-lg-6 order-lg-last">
-                        <img class="img-fluid" src="assets/img/category_img_02.jpg" alt="">
-                    </div>
-                    <div class="col-lg-6 mb-0 d-flex align-items-center">
-                        <div class="text-align-left">
-                            <h1 class="h1">Línea Hamacas</h1>
-                            <h3 class="h2">Hamacas hechas a mano. </h3>
-                            <p>
-                                 
-                                
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <a class="carousel-control-prev text-decoration-none w-auto ps-3" href="#template-mo-zay-hero-carousel" role="button" data-bs-slide="prev">
-        <i class="fas fa-chevron-left"></i>
-    </a>
-    <a class="carousel-control-next text-decoration-none w-auto pe-3" href="#template-mo-zay-hero-carousel" role="button" data-bs-slide="next">
-        <i class="fas fa-chevron-right"></i>
-    </a>
-</div>
-<!-- fin carrusel -->
-    <section class="container py-5">
-        <div class="row text-center pt-3">
-            <div class="col-lg-6 m-auto">
-                <h1 class="h1">Categorías del mes...</h1>
-                <p>
-                    Esta son la categorias mas vendidas del mes de octubre.....
-                </p>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-12 col-md-4 p-5 mt-3">
-                <a href="compras.html"><img src="assets/img/category_img_01.jpg" class="rounded-circle img-fluid border"> </a>
-                <h5 class="text-center mt-3 mb-3">Sombreros...</h5>
-                <p class="text-center"><a class="btn btn-success" href="compras.html">Ir a Comprar</a></p>
-            </div>
-        
-            <div class="col-12 col-md-4 p-5 mt-3">
-                <a href="compras.html"><img src="assets/img/category_img_02.jpg" class="rounded-circle img-fluid border"> </a>
-                <h5 class="text-center mt-3 mb-3">Hamacas...</h5>
-                <p class="text-center"><a class="btn btn-success" href="compras.html">Ir a Comprar</a></p>
-            </div>
-        
-            <div class="col-12 col-md-4 p-5 mt-3">
-                <a href="compras.html"><img src="assets/img/category_img_03.jpg" class="rounded-circle img-fluid border"> </a>
-                <h5 class="text-center mt-3 mb-3">Accesorios...</h5>
-                <p class="text-center"><a class="btn btn-success" href="compras.html">Ir a Comprar</a></p>
-            </div>
-        </div>
-
-
-    </section>
-    <section class="bg-light">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
         <div class="container py-5">
-            <div class="row text-center py-3">
-                <div class="col-lg-6 m-auto">
-                    <h1 class="h1">Productos destacados...</h1>
-                    <p>
-                        Los productos destacados del mes son:
-                    </p>
-                </div>
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <h1 class="display-5 text-primary fw-bold">Upcus</h1>
+              <p class="lead mb-3 fst-italic">Tu arte, tu negocio, tu crecimiento.</p>
+              <p>Plataforma que visibiliza y comercializa el trabajo de artesanos colombianos. Encuentra piezas con historia, hechas a mano y con comercio justo.</p>
+              <a href="productos.html" class="btn btn-lg btn-success mt-3">Explorar productos</a>
             </div>
-        
-        <div class="row">
-            <div class="col-12 col-md-4 mb-4">
-                <div class="card h-100">
-                    <a href="compras.html">
-                        <img src="assets/img/feature_prod_01.jpg" class="card-img-top">
-                    </a>
-                    <div class="card-body">
-                        <ul class="list-unstyled d-flex justify-content-between">
-                            <li class="text-muted text-right">$250.000</li>
-                        </ul>
-                        <p>
-                            Sombrero vueltiao, hecho a mano...
-                        </p>
-                        <p class="text-muted">Vistas (30)</p>
-                    </div>
-
-                </div>
+            <div class="col-lg-6 text-center">
+              <img src="assets/img/hero.jpg" class="img-fluid rounded shadow" alt="Artesanías destacadas">
             </div>
-            <div class="col-12 col-md-4 mb-4">
-                <div class="card h-100">
-                    <a href="compras.html">
-                        <img src="assets/img/feature_prod_02.jpg" class="card-img-top">
-                    </a>
-                    <div class="card-body">
-                        <ul class="list-unstyled d-flex justify-content-between">
-                            <li class="text-muted text-right">$250.000</li>
-                        </ul>
-                        <p>
-                            Sombrero vueltiao, hecho a mano...
-                        </p>
-                        <p class="text-muted">Vistas (30)</p>
-                    </div>
-
-                </div>
-            </div>
-            <div class="col-12 col-md-4 mb-4">
-                <div class="card h-100">
-                    <a href="compras.html">
-                        <img src="assets/img/feature_prod_01.jpg" class="card-img-top">
-                    </a>
-                    <div class="card-body">
-                        <ul class="list-unstyled d-flex justify-content-between">
-                            <li class="text-muted text-right">$250.000</li>
-                        </ul>
-                        <p>
-                            Sombrero vueltiao, hecho a mano...
-                        </p>
-                        <p class="text-muted">Vistas (30)</p>
-                    </div>
-
-                </div>
-            </div>
+          </div>
         </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="container py-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6 order-lg-2">
+              <h2 class="h1 text-dark">Accesorios y complementos</h2>
+              <p>Accesorios únicos, bolsos y mochilas tejidas por manos artesanas. Calidad y diseño local en cada pieza.</p>
+              <a href="productos.html" class="btn btn-outline-success">Ver accesorios</a>
+            </div>
+            <div class="col-lg-6 order-lg-1 text-center">
+              <img src="assets/img/category_img_03.jpg" class="img-fluid rounded shadow" alt="Accesorios Upcus">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <div class="container py-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <h2 class="h1 text-dark">Hamacas y confort</h2>
+              <p>Hamacas artesanales hechas con materiales locales, confort y tradición en un solo producto.</p>
+              <a href="productos.html" class="btn btn-success">Comprar hamacas</a>
+            </div>
+            <div class="col-lg-6 text-center">
+              <img src="assets/img/category_img_02.jpg" class="img-fluid rounded shadow" alt="Hamacas Upcus">
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-</section>
 
-     <!-- fin secciones-->
+    <button class="carousel-control-prev" type="button" data-bs-target="#upcus-hero-carousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#upcus-hero-carousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
 
-    <!-- inicio de pie-->
-    <footer class="bg-dark" id="templatemo_footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4 pt-5">
-                    <h2 class="h2 text-success border-bottom pb-3 border-light log">ProdArt</h2>
-                    <ul class="list-unstyled text-light footer-link-list">
-                        <li>
-                            <i class="fas fa-map-marker-alt fa-fw"></i>
-                            Local principal - Bogotá - Colombia
-                        </li>
+  <!-- ======================================================== -->
+  <!-- SECCIÓN: CATEGORÍAS DEL MES                              -->
+  <!-- ======================================================== -->
+  <section class="container py-5">
+    <div class="row text-center mb-4">
+      <div class="col-lg-8 mx-auto">
+        <h2 class="display-6">Categorías del mes</h2>
+        <p class="text-muted">Las colecciones con mayor demanda este mes en Upcus.</p>
+      </div>
+    </div>
 
-                        <li>
-                            <i class="fa fa-phone fa-fw"></i>
-                            <a class="text-decoration-none" href="tel: 057-320-202-02-02">057-320-202-02-02</a>
-                        </li>
-                        <li>
-                            <i class="fa fa-envelope mx-2"></i>
-                            <a class="text-decoration-none" href="mailto:info@prodart.com">info@prodart.com</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-md-4 pt-5">
-                    <h2 class="h2 text-light border-bottom pb-3 border-light">Productos</h2>
-                    <ul class="list-unstyled text-light footer-link-list">
-                        <li><a class="text-decoration-none" href="compras.html">Sombreros</a></li>
-                        <li><a class="text-decoration-none" href="compras.html">Hamacas</a></li>
-                        <li><a class="text-decoration-none" href="compras.html">Platería</a></li>
-                        <li><a class="text-decoration-none" href="compras.html">Bolsos</a></li>
-                        <li><a class="text-decoration-none" href="compras.html">Mochilas</a></li>
-                        <li><a class="text-decoration-none" href="compras.html">Tapetes</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-4 pt-5">
-                    <h2 class="h2 text-light border-bottom pb-3 border-light">Mas información</h2>
-                    <ul class="list-unstyled text-light footer-link-list">
-                        <li><a class="text-decoration-none" href="index.html">Home</a></li>
-                        <li><a class="text-decoration-none" href="acercade.html">A cerca de</a></li>
-                        <li><a class="text-decoration-none" href="compras.html">Compras</a></li>
-                        <li><a class="text-decoration-none" href="productos.html">Productos</a></li>
-                        <li><a class="text-decoration-none" href="contacto.html">Contacto</a></li>
-                    </ul>
-                </div>
-            </div>
+    <div class="row g-4">
+      <div class="col-12 col-md-4 text-center">
+        <a href="compras.html"><img src="assets/img/category_img_01.jpg" class="rounded-circle img-fluid border" alt="Sombreros"></a>
+        <h5 class="mt-3">Sombreros</h5>
+        <p class="mb-2">Sombreros tradicionales tejidos a mano.</p>
+        <a href="compras.html" class="btn btn-outline-success btn-sm">Ir a comprar</a>
+      </div>
 
-            <div class="row text-light mb-4">
-                <div class="col-12 mb-3">
-                    <div class="w-100 my-3 border-top border-light"></div>
-                </div>
-                <div class="col-auto me-auto">
-                    <ul class="list-inline text-left footer-icons">
-                        <li class="list-inline-item border border-light rounded-circle text-center">
-                            <a class="text-light text-decoration-none" target="_blank" href="http://facebook.com/"><i class="fab fa-facebook-f fa-lg fa-fw"></i></a>
-                        </li>
-                        <li class="list-inline-item border border-light rounded-circle text-center">
-                            <a class="text-light text-decoration-none" target="_blank" href="https://www.instagram.com/"><i class="fab fa-instagram fa-lg fa-fw"></i></a>
-                        </li>
-                        <li class="list-inline-item border border-light rounded-circle text-center">
-                            <a class="text-light text-decoration-none" target="_blank" href="https://twitter.com/"><i class="fab fa-twitter fa-lg fa-fw"></i></a>
-                        </li>
-                        
-                    </ul>
-                </div>
-                <div class="col-auto">
-                    <label class="sr-only" for="subscribeEmail">Escriba su Email</label>
-                    <div class="input-group mb-2">
-                        <input type="text" class="form-control bg-dark border-light" id="subscribeEmail" placeholder="Email address">
-                        <div class="input-group-text btn-success text-light">Subscribirse</div>
-                    </div>
-                </div>
-            </div>
+      <div class="col-12 col-md-4 text-center">
+        <a href="compras.html"><img src="assets/img/category_img_02.jpg" class="rounded-circle img-fluid border" alt="Hamacas"></a>
+        <h5 class="mt-3">Hamacas</h5>
+        <p class="mb-2">Hamacas confortables y resistentes para tu hogar.</p>
+        <a href="compras.html" class="btn btn-outline-success btn-sm">Ir a comprar</a>
+      </div>
 
+      <div class="col-12 col-md-4 text-center">
+        <a href="compras.html"><img src="assets/img/category_img_03.jpg" class="rounded-circle img-fluid border" alt="Accesorios"></a>
+        <h5 class="mt-3">Accesorios</h5>
+        <p class="mb-2">Mochilas, bolsos y pulseras con diseño local.</p>
+        <a href="compras.html" class="btn btn-outline-success btn-sm">Ir a comprar</a>
+      </div>
+    </div>
+  </section>
 
+  <!-- ======================================================== -->
+  <!-- SECCIÓN: PRODUCTOS DESTACADOS                            -->
+  <!-- ======================================================== -->
+  <section class="bg-light py-5">
+    <div class="container">
+      <div class="row text-center mb-4">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="display-6">Productos destacados</h2>
+          <p class="text-muted">Seleccionados por su calidad, diseño y tradición.</p>
         </div>
-        <div class="w-100 bg-black py-3">
-            <div class="container">
-                <div class="row pt-2">
-                    <p class="text-left text-light">
-                        Copyright &copy; 2024 - ProdArt | Diseñado por: Pablo Carr
-                    </p>
-                </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <a href="compras.html"><img src="assets/img/feature_prod_01.jpg" class="card-img-top" alt="Sombrero Vueltiao"></a>
+            <div class="card-body">
+              <h5 class="card-title">Sombrero Vueltiao</h5>
+              <p class="card-text text-muted">$250.000</p>
+              <p class="small text-muted">Sombrero tradicional tejido a mano. Ideal para colecciones y regalos.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <button class="btn btn-sm btn-primary" onclick="agregarAlCarrito(1)">Agregar</button>
+                <small class="text-muted">Vistas (30)</small>
+              </div>
             </div>
+          </div>
         </div>
-    </footer>
-    <!-- fin de pie-->
-        <!-- archivos js-->
-        <script src="assets/js/bootstrap.bundle.min.js"></script>
-        <script src="assets/js/jquery-migrate-1.2.1.min.js"></script>
-        <script src="assets/js/jquery-1.11.0.min.js"></script>
-        <script src="assets/js/templatemo.js"></script>
-        <script src="assets/js/custom.js"></script>
-        <script src="assets/js/carrito.js"></script>
+
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <a href="compras.html"><img src="assets/img/feature_prod_02.jpg" class="card-img-top" alt="Mochila Wayuu"></a>
+            <div class="card-body">
+              <h5 class="card-title">Mochila Wayuu</h5>
+              <p class="card-text text-muted">$180.000</p>
+              <p class="small text-muted">Diseños coloridos y fabricación artesanal.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <button class="btn btn-sm btn-primary" onclick="agregarAlCarrito(2)">Agregar</button>
+                <small class="text-muted">Vistas (45)</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card h-100 shadow-sm">
+            <a href="compras.html"><img src="assets/img/feature_prod_03.jpg" class="card-img-top" alt="Hamaca Artesanal"></a>
+            <div class="card-body">
+              <h5 class="card-title">Hamaca Artesanal</h5>
+              <p class="card-text text-muted">$320.000</p>
+              <p class="small text-muted">Tejida en algodón 100% colombiano.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <button class="btn btn-sm btn-primary" onclick="agregarAlCarrito(3)">Agregar</button>
+                <small class="text-muted">Vistas (27)</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /row productos -->
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECCIÓN: INFORMACIÓN / VENTAJAS                          -->
+  <!-- ======================================================== -->
+  <section class="container py-5">
+    <div class="row g-4 align-items-center">
+      <div class="col-md-6">
+        <h3 class="h3">¿Por qué vender o comprar en Upcus?</h3>
+        <ul class="list-unstyled">
+          <li class="mb-2"><i class="fa fa-check text-success me-2"></i>Comercio justo y directo con artesanos.</li>
+          <li class="mb-2"><i class="fa fa-check text-success me-2"></i>Productos con historias y técnicas tradicionales.</li>
+          <li class="mb-2"><i class="fa fa-check text-success me-2"></i>Envíos seguros y opciones de pago fáciles.</li>
+        </ul>
+        <a href="acercade.html" class="btn btn-outline-primary">Conoce nuestra misión</a>
+      </div>
+
+      <div class="col-md-6 text-center">
+        <img src="assets/img/about_preview.jpg" class="img-fluid rounded shadow" alt="Acerca de Upcus">
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- SECCIÓN: TESTIMONIOS (estático)                          -->
+  <!-- ======================================================== -->
+  <section class="bg-secondary bg-opacity-10 py-5">
+    <div class="container">
+      <div class="row text-center mb-4">
+        <div class="col-lg-8 mx-auto">
+          <h2 class="h4">Lo que dicen nuestros clientes</h2>
+          <p class="text-muted">Reseñas reales de compradores satisfechos.</p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm p-3">
+            <p class="mb-1">"Producto excelente y la atención fue rápida. Recomiendo 100%."</p>
+            <small class="text-muted">— Mariana P., Bogotá</small>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm p-3">
+            <p class="mb-1">"La calidad del tejido es increíble, hermosa artesanía."</p>
+            <small class="text-muted">— Juan C., Medellín</small>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card border-0 shadow-sm p-3">
+            <p class="mb-1">"El envío llegó muy bien embalado. Excelente experiencia."</p>
+            <small class="text-muted">— Laura R., Cali</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- CTA: SUSCRÍBETE / NEWSLETTER                              -->
+  <!-- ======================================================== -->
+  <section class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 text-center">
+        <h3 class="h4">Suscríbete al boletín de Upcus</h3>
+        <p class="text-muted">Recibe novedades, descuentos y lanzamientos exclusivos.</p>
+        <form id="newsletter-form" class="d-flex justify-content-center" onsubmit="event.preventDefault(); alert('¡Gracias por suscribirte!');">
+          <input type="email" id="newsletter-email" class="form-control w-50 me-2" placeholder="Tu correo electrónico" required />
+          <button class="btn btn-success">Suscribirse</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================== -->
+  <!-- PIE DE PÁGINA                                             -->
+  <!-- ======================================================== -->
+  <footer class="bg-dark text-light pt-5" id="upcus_footer">
+    <div class="container">
+      <div class="row">
+        <!-- Columna 1: Acerca -->
+        <div class="col-md-4 mb-4">
+          <h5 class="text-success">Upcus</h5>
+          <p class="small text-muted">Promovemos la artesanía colombiana y conectamos productores con el mundo. Comercio justo y diseño con propósito.</p>
+        </div>
+
+        <!-- Columna 2: Links -->
+        <div class="col-md-4 mb-4">
+          <h6>Explorar</h6>
+          <ul class="list-unstyled">
+            <li><a href="productos.html" class="text-decoration-none text-light">Productos</a></li>
+            <li><a href="compras.html" class="text-decoration-none text-light">Compras</a></li>
+            <li><a href="acercade.html" class="text-decoration-none text-light">Acerca de</a></li>
+            <li><a href="contacto.html" class="text-decoration-none text-light">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Contacto -->
+        <div class="col-md-4 mb-4">
+          <h6>Contacto</h6>
+          <p class="small mb-1"><i class="fa fa-map-marker-alt me-2"></i>Bogotá, Colombia</p>
+          <p class="small mb-1"><i class="fa fa-phone me-2"></i>+57 320 555 55 55</p>
+          <p class="small mb-0"><i class="fa fa-envelope me-2"></i><a href="mailto:info@upcus.com" class="text-decoration-none text-light">info@upcus.com</a></p>
+        </div>
+      </div>
+
+      <div class="row align-items-center mt-4">
+        <div class="col-md-6">
+          <ul class="list-inline mb-0">
+            <li class="list-inline-item me-2"><a href="https://facebook.com/" class="text-light"><i class="fab fa-facebook-f"></i></a></li>
+            <li class="list-inline-item me-2"><a href="https://instagram.com/" class="text-light"><i class="fab fa-instagram"></i></a></li>
+            <li class="list-inline-item me-2"><a href="https://twitter.com/" class="text-light"><i class="fab fa-twitter"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-6 text-md-end">
+          <small class="text-muted">© 2025 Upcus — Tu arte, tu negocio, tu crecimiento.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+ 
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/jquery-1.11.0.min.js"></script>
+  <script src="assets/js/jquery-migrate-1.2.1.min.js"></script>
+  <script src="assets/js/templatemo.js"></script>
+  <script src="assets/js/custom.js"></script>
+
+  <script src="assets/js/carrito.js"></script>
+  <script src="assets/js/contador.js"></script>
+
+  <script>
+    (function() {
+      const form = document.getElementById('form-busqueda');
+      const input = document.getElementById('input-search');
+
+      if (form && input) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const q = input.value.trim();
+          if (!q) {
+            alert('Por favor escribe un término de búsqueda.');
+            return;
+          }
+    
+          window.location.href = 'productos.html?q=' + encodeURIComponent(q);
+        });
+      }
+
+
+      const newsletter = document.getElementById('newsletter-form');
+      if (newsletter) {
+        newsletter.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const email = document.getElementById('newsletter-email').value.trim();
+          if (!email) {
+            alert('Escribe tu email para suscribirte.');
+            return;
+          }
+
+          alert('¡Gracias! Hemos recibido tu suscripción: ' + email);
+          document.getElementById('newsletter-email').value = '';
+        });
+      }
+    })();
+  </script>
+
+ 
 
 </body>
 </html>
