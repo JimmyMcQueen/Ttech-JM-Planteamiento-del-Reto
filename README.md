@@ -53,7 +53,8 @@ Consulta el archivo [`QA_REPORT.md`](./QA_REPORT.md) para ver los resultados de 
 ## 🌐 Despliegue
 
 El sitio está publicado en **GitHub Pages**:  
-👉 [https://jimmymcqueen.github.io/Upcus/](https://jimmymcqueen.github.io/Upcus/)
+👉 https://github.com/JimmyMcQueen/Ttech-JM-Planteamiento-del-Reto
+👉 https://jimmymcqueen.github.io/Ttech-JM-Planteamiento-del-Reto/
 
 ---
 
